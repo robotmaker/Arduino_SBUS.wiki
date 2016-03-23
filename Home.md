@@ -14,7 +14,7 @@ The Arduino sketch interprets the S.BUS interface on the Frysky receivers (such 
 
 So you can assign a switch, for example,  to turn on LED's (headlights), sensors, Buzzers and even low cost PWM servos. 
 
-ROBOTmaker has developed a 360 degree Infra red proximity sensor (IRCF360) which they are testing a connection to a quadcopter flight controller for support or autonomous flights - such as hovering a determined distance off the ground (determined for example by position of the TX slider) or avoiding hitting walls and other obstacle. Even for autonomous racing of micro quad through a maze.  
+ROBOTmaker has developed a 360 degree Infra red proximity sensor (IRCF360) and are testing a connection to a quadcopter flight controller for support or autonomous flights - such as hovering a determined distance off the ground (determined for example by position of the TX slider) or avoiding hitting walls and other obstacle. Even for autonomous racing of micro quad through a maze.  
 
 You can follow this project on our website [ROBOTmaker](http://www.robotmaker.eu/ROBOTmaker/quadcopter-3d-proximity-sensing)
 
