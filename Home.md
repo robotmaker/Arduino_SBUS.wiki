@@ -2,11 +2,11 @@
 
 This Arduino sketch which may be useful if you are into radio controlled models and need to use all 16 channels from your Radio equipment - even though you only have a 4 channel receiver such as the XR4. 
 
-This S.BUS enable servos to be connected on a single bus; hence reducing the number of cables in a radio controlled model. 
+This S.BUS enable you to connect up to 16 servos on to a single bus of 3 wires (+,-,~); hence reducing the number of cables in a radio controlled model. 
 
 This Arduino sketch which can be used to trigger 16 channels enables a connection to a S.BUS interface on a Frysky receiver module, such as the X4R / X8R. 
 
-So, if you are using a Taranis transmitter with many switches, slider or you've connected an additional multi-position pot to the transmitter - you can assign each switch / switch - position to a separate channel. 
+So, if you are using a Taranis transmitter with many switches, slider or you've connected an additional multi-position pot to the transmitter - you can assign each switch or switch - position to a separate channel. 
 
 How is this possible? 
 
