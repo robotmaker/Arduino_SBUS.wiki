@@ -10,7 +10,7 @@ You are then able to  configure and map the Arduino pins to any available RC cha
 
 It's only limited to the number of channels and the number of free I/O ports on your Ardiuno.    The Arduino can be added 'in-line' with any other SBUS device on your RC model.
 
-Please note that only limited testing has been done on using various RC cars and drones. so don't use this device for any critical or non-critical control of your model without thorough testing. You use the solution and code at your own risk. 
+Please note that only limited testing has been done on various RC cars and drones in a controlled environment. So please don't use this device for any critical or non-critical control of your model without thorough testing. You therefore use the solution and code at your own risk. 
 
 This Arduino sketch which may be useful if you are into radio controlled models and need to use all 16 channels from your Radio equipment - even though you only have a 4 channel receiver such as the XR4. 
 
