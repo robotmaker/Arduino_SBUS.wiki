@@ -1,6 +1,6 @@
 ### Welcome to the Arduino_S.BUS wiki!
 
-This Arduino sketch expands the S.BUS using an Arduino such as a small Ardiono Nano or ProMicro making the full 16 channels available on your FrSky compatile RC receiver  (such as the XR8 or  XR4) which would otherwise be limited to just a few PWM ports. 
+This Arduino sketch expands the S.BUS using an Arduino (e.g. a small Ardiono Nano or ProMicro) making the full 16 channels available on your FrSky compatile RC receiver  (such as the XR8 or  XR4) which would otherwise be limited to just a few PWM ports. 
 
 This sketch gives additional  possibilities with your RC projects such as proportional or pre-set control of servos, switching on landing lights, ativiating buzzers, launching parachutes, reading sensors on your RC model as remote telemetry data,  etc. 
 
